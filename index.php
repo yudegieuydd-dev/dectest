@@ -11,8 +11,8 @@
 <link href="01css32bd.css" rel="stylesheet"> 
 <script type="text/javascript" src="https://code.jquery.com/jquery-1.4.4.min.js"></script> 
 
-    <!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.io/js/pa-wirqokl-A7rJjtb7k8_aE.js"></script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-1S4xJP-Mn5Zd-LhW_pkki.js"></script>
 <script>
   window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
   plausible.init()
